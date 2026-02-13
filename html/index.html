@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div
+      class="max-w-md mx-auto mt-10 p-6 bg-white shadow-lg rounded-xl font-sans"
+    >
+      <h1 class="text-2xl font-bold mb-4 text-center">Task Manager</h1>
+
+      <!-- Input Section -->
+      <div class="flex gap-0 mb-4">
+        <input
+          type="text"
+          id="taskInput"
+          placeholder="Add a new task..."
+          class="flex-1 border-2 border-gray-300 p-2 rounded-l-lg outline-none focus:border-blue-500"
+        />
+        <button
+          id="addTaskBtn"
+          class="bg-blue-600 text-white px-4 py-2 rounded-r-lg hover:bg-blue-700 transition-all"
+        >
+          Add Task
+        </button>
+      </div>
+
+      <!-- Task Counters -->
+      <div
+        class="flex justify-between mb-4 text-sm font-semibold text-gray-600"
+      >
+        <span>Total Tasks: <span id="totalCount">0</span></span>
+        <span>Completed: <span id="completedCount">0</span></span>
+      </div>
+
+      <!-- Task List -->
+      <ul id="taskList" class="space-y-2 mb-4"></ul>
+
+      <!-- Clear All Button -->
+      <button
+        id="clearAllBtn"
+        class="w-full bg-red-100 text-red-600 py-2 rounded-lg hover:bg-red-200 transition-all font-bold"
+      >
+        Clear All Tasks
+      </button>
+    </div>
+    <script src="/html/secondassignment.js"></script>
+  </body>
+</html>
